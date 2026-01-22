@@ -1,16 +1,36 @@
-## Hi there 👋
+# Olá! 
 
-<!--
-**marcelatalent/marcelatalent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou a Marcela — Tech Recruiter & Hunter.
 
-Here are some ideas to get you started:
+Atuo conectando profissionais de tecnologia a oportunidades alinhadas a **contexto real**, **propósito** e **desafio técnico de verdade**.  
+Acredito em processos transparentes, conversas honestas e decisões bem contextualizadas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Como eu trabalho
+- Alinhamento claro sobre contexto, stack e momento da empresa
+- Respeito ao tempo e à senioridade de cada pessoa
+- Valorizo processo, raciocínio e aprendizado — não código perfeito
+- Comunicação aberta durante todo o processo
+
+---
+
+## Vagas com as quais costumo trabalhar
+- Backend (Java, Node)
+- Dados
+- Produto
+- Software
+- Tecnologia em geral
+
+*(As oportunidades variam conforme os projetos ativos)*
+
+---
+
+## Curte trocar ideia?
+Se fizer sentido, fique à vontade para compartilhar algum projeto, repositório ou estudo que represente bem seu momento atual.  
+
+---
+
+## Contato
+Email: marcela.talent@gmail.com  
+LinkedIn: https://www.linkedin.com/in/marcelaquerubino
